@@ -27,3 +27,5 @@ framework-bench = "framework_bench.cli:main"
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+[tool.setuptools.packages.find]
+include = ["framework_bench*"]
